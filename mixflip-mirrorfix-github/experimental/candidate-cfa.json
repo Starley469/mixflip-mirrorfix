@@ -1,0 +1,200 @@
+{
+  "status": "EXPERIMENT_ONLY_NOT_VERIFIED",
+  "file": "ov60a40-3820-xor04-cfa-UNVERIFIED.bin",
+  "sourceSha256": "c52a0b93aae8f87281e48b76a54e04818253e42ddebc073631110141720896cf",
+  "sha256": "f307ec11b8670c76faf8d4b1fed6954ac8e2850f030fcb0664098c33f982079e",
+  "changedByteCount": 46,
+  "changes": [
+    {
+      "recordOffset": "0x3f1b2",
+      "old": "0x4",
+      "new": "0x0",
+      "oldRef": 141,
+      "newRef": 67
+    },
+    {
+      "recordOffset": "0x40cbe",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 684,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x427f2",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 1242,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x4429e",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 1794,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x45d52",
+      "old": "0x4",
+      "new": "0x0",
+      "oldRef": 2346,
+      "newRef": 67
+    },
+    {
+      "recordOffset": "0x4771a",
+      "old": "0x4",
+      "new": "0x0",
+      "oldRef": 2883,
+      "newRef": 67
+    },
+    {
+      "recordOffset": "0x490e2",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 3420,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x4aabe",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 3957,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x4c48a",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 4494,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x4de9e",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 5037,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x4f97e",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 5595,
+      "newRef": 105
+    },
+    {
+      "recordOffset": "0x5140e",
+      "old": "0x2",
+      "new": "0x6",
+      "oldRef": 6147,
+      "newRef": 225
+    },
+    {
+      "recordOffset": "0x52e22",
+      "old": "0x2",
+      "new": "0x6",
+      "oldRef": 6690,
+      "newRef": 225
+    },
+    {
+      "recordOffset": "0x54902",
+      "old": "0x2",
+      "new": "0x6",
+      "oldRef": 7248,
+      "newRef": 225
+    },
+    {
+      "recordOffset": "0x5c8e4",
+      "old": "0x6",
+      "new": "0x2",
+      "oldRef": 9758,
+      "newRef": 105
+    }
+  ],
+  "cfaChanges": [
+    {
+      "mode": 0,
+      "offset": "0x3da8e",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 1,
+      "offset": "0x3dbfa",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 2,
+      "offset": "0x3dd66",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 3,
+      "offset": "0x3ded2",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 4,
+      "offset": "0x3e03e",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 5,
+      "offset": "0x3e1aa",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 6,
+      "offset": "0x3e316",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 7,
+      "offset": "0x3e482",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 8,
+      "offset": "0x3e5ee",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 9,
+      "offset": "0x3e75a",
+      "old": 2,
+      "new": 0
+    },
+    {
+      "mode": 10,
+      "offset": "0x3e8c6",
+      "old": 2,
+      "new": 0
+    },
+    {
+      "mode": 11,
+      "offset": "0x3ea32",
+      "old": 3,
+      "new": 1
+    },
+    {
+      "mode": 12,
+      "offset": "0x3eb9e",
+      "old": 0,
+      "new": 2
+    },
+    {
+      "mode": 13,
+      "offset": "0x3ed0a",
+      "old": 0,
+      "new": 2
+    }
+  ]
+}

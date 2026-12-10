@@ -1,0 +1,8 @@
+{
+  "file": "libchxlogicalcameratable-role0to20.so",
+  "target": "/odm/lib64/camera/libchxlogicalcameratable.so",
+  "baseline_sha256": "609a9e733462102e7814a82db54c9f3549bdb70a7b8434fe0fbedf07b8309e4a",
+  "sha256": "db9e7c3a165ba285e685153a17821c7d56a61f3c079e3d10848a29b82af21642",
+  "size": 27736,
+  "description": "Change ID 0 role from 64 to 20 so shared Tele metadata keeps role=20 for MIUI Camera"
+}

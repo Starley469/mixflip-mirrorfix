@@ -1,0 +1,45 @@
+{
+  "file": "com.qti.chi.override-id0tele.so",
+  "target": "/odm/lib64/hw/com.qti.chi.override.so",
+  "baseline_sha256": "b5016110a27ef8a92116f4c22ee8fb2d41a255f6460ebef42d0deffba831b887",
+  "sha256": "39c5aec49dc4486b05cc3f5fbdb92df33b3bc85bb605515e99cc58bc52a32c11",
+  "size": 6246656,
+  "patches": [
+    {
+      "offset": "0x328c84",
+      "before": "add x4, x0, #0x40",
+      "after": "add x4, x0, #0x20",
+      "desc": "add x4, x0, #0x40 -> add x4, x0, #0x20 (1 physical cam)"
+    },
+    {
+      "offset": "0x328c98",
+      "before": "stp q2, q0, [x0]",
+      "after": "stp q1, q3, [x0]",
+      "desc": "stp q2, q0, [x0] -> stp q1, q3, [x0] (element 0 = TelePhysicalCam)"
+    },
+    {
+      "offset": "0x328cb8",
+      "before": "bl #0x5cde60",
+      "after": "nop",
+      "desc": "bl alloc(8) -> nop"
+    },
+    {
+      "offset": "0x328cbc",
+      "before": "str x0, [x21, #0x30]",
+      "after": "nop",
+      "desc": "str x0, [x21, #0x30] -> nop"
+    },
+    {
+      "offset": "0x328cc4",
+      "before": "str x27, [x0], #8",
+      "after": "nop",
+      "desc": "str x27, [x0], #8 -> nop"
+    },
+    {
+      "offset": "0x328cc8",
+      "before": "stp x0, x0, [x21, #0x38]",
+      "after": "nop",
+      "desc": "stp x0, x0, [x21, #0x38] -> nop"
+    }
+  ]
+}

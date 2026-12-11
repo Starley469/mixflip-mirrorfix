@@ -1,0 +1,27 @@
+{
+  "file": "com.xiaomi.plugin.swflip-noteleswflip.so",
+  "target": "/odm/lib64/camera/plugins/com.xiaomi.plugin.swflip.so",
+  "baseline_sha256": "07f9be1ce13e63d3a49a2cd37af69a280a8fd75b318f7327d0ad8d0ca2a6afb4",
+  "sha256": "232daf557fccb3f9e73062db8a101644967d01f34f8a8c922ecc442ad3be25e0",
+  "size": 24624,
+  "patches": [
+    {
+      "offset": "0x21f8",
+      "before": "cset w19, ne",
+      "after": "mov w19, wzr",
+      "desc": "Disable MIVI MiSwFlipPlugin software horizontal flip for stock camera 1x/2x folded captures"
+    }
+  ],
+  "disasm": [
+    "0x21e4: ldr x8, [sp, #0x30]",
+    "0x21e8: cbz x8, #0x2200",
+    "0x21ec: ldr x8, [sp, #0x38]",
+    "0x21f0: ldrb w8, [x8]",
+    "0x21f4: cmp w8, #0",
+    "0x21f8: mov w19, wzr",
+    "0x21fc: b #0x2204",
+    "0x2200: mov w19, wzr",
+    "0x2204: ldr x0, [x20]"
+  ],
+  "description": "Disable MiSwFlipPlugin software horizontal flip (4-byte patch at 0x21f8: cset w19, ne -> mov w19, wzr)"
+}

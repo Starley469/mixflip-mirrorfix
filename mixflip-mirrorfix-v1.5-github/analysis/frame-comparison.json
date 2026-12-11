@@ -1,0 +1,30 @@
+[
+  {
+    "baseline": "beforetrialawake3",
+    "trial": "trial3820xor04-2e65726a",
+    "size": [
+      1280,
+      960
+    ],
+    "lumaCorrelation": {
+      "none": 0.852403,
+      "rawHorizontal": -0.634025,
+      "rawVertical": 0.991368,
+      "rawBoth": -0.588472
+    }
+  },
+  {
+    "baseline": "beforetrialawake3",
+    "trial": "trial3820cfa-b87d323b",
+    "size": [
+      1280,
+      960
+    ],
+    "lumaCorrelation": {
+      "none": 0.860443,
+      "rawHorizontal": -0.570768,
+      "rawVertical": 0.998623,
+      "rawBoth": -0.531213
+    }
+  }
+]

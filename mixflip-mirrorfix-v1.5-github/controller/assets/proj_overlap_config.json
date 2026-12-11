@@ -1,0 +1,1341 @@
+{
+    "project_overlap_config_fn": "proj_overlap_config.json",
+    "device_ex_info_fn": "device_ex_info.json",
+
+    "CAMX__SENSOR_IMAGE_SIZES": [
+        {
+            "width" : 8192,
+            "height" : 6144,
+            "note" : "Wide/Tele HWRemosaic"
+        },
+        {
+            "width" : 4096,
+            "height" : 3072,
+            "note" : "Wide/Tele binning 4:3"
+        },
+        {
+            "width" : 4096,
+            "height" : 2304,
+            "note" : "Wide/Tele binning 16:9"
+        },
+        {
+            "width" : 3264,
+            "height" : 2448,
+            "note" : "Front 4:3"
+        }
+    ],
+    "CAMX__STANDARD_IMAGE_SIZES": [
+        {
+            "width" : 3072,
+            "height" : 3072,
+            "note" : "Wide, Ultra & Tele 1:1"
+        },
+        {
+            "width" : 4096,
+            "height" : 2160,
+            "note" : "DC4K Video"
+        },
+        {
+            "width" : 4096,
+            "height" : 1728,
+            "note" : "Wide & tele 12:5 (full screen) - Unfold"
+        },
+        {
+            "width" : 3536,
+            "height" : 3072,
+            "note" : "Wide & tele 23:20 (full screen) - Fold"
+        },
+        {
+            "width" : 4080,
+            "height" : 3060,
+            "note" : "2x Bokeh 4:3 Strict 4:3 size"
+        },
+        {
+            "width" : 4080,
+            "height" : 2296,
+            "note" : "SDK UW 16:9 Strict 16:9 size"
+        },
+        {
+            "width" : 4080,
+            "height" : 1836,
+            "note" : "SDK UW 20:9 Strict 20:9 size"
+        },
+        {
+            "width" : 3840,
+            "height" : 2160,
+            "note" : "4K Video"
+        },
+        {
+            "width" : 2880,
+            "height" : 2160,
+            "note" : "3rdparty 4:3"
+        },
+        {
+            "width" : 2448,
+            "height" : 2448,
+            "note" : "Front 1:1"
+        },
+        {
+            "width" : 3264,
+            "height" : 1836,
+            "note" : "Front 16:9"
+        },
+        {
+            "width" : 3264,
+            "height" : 1368,
+            "note" : "Front 12:5 (full screen) - Unfold"
+        },
+        {
+            "width" : 2576,
+            "height" : 1080,
+            "note" : "Preview 12:5 (full screen) - Unfold"
+        },
+        {
+            "width" : 1248,
+            "height" : 1080,
+            "note" : "Preview 23:20 (full screen) - Fold"
+        },
+        {
+            "width" : 832,
+            "height" : 720,
+            "note" : "Video 23:20 720P (full screen) - Fold"
+        },
+        {
+            "width" : 2496,
+            "height" : 2160,
+            "note" : "Video 23:20 4K (full screen) - Fold"
+        },
+        {
+            "width" : 1920,
+            "height" : 1080,
+            "note" : "Preview 16:9"
+        },
+        {
+            "width" : 2560,
+            "height" : 1440,
+            "note" : "3rdparty 16:9"
+        },
+        {
+            "width" : 1920,
+            "height" : 1440,
+            "note" : "3rdparty S1440P"
+        },
+        {
+            "width" : 1600,
+            "height" : 1200,
+            "note" : "UXGA"
+        },
+        {
+            "width" : 1440,
+            "height" : 1080,
+            "note" : "Preview 4:3"
+        },
+        {
+            "width" : 1280,
+            "height" : 960,
+            "note" : "SXGA"
+        },
+        {
+            "width" : 1600,
+            "height" : 720,
+            "note" : "720p 20:9"
+        },
+        {
+            "width" : 1280,
+            "height" : 720,
+            "note" : "720p"
+        },
+        {
+            "width" : 960,
+            "height" : 720,
+            "note" : "720p 4:3"
+        },
+        {
+            "width" : 1716,
+            "height" : 720,
+            "note" : "Bokeh preview full frame size"
+        },
+        {
+            "width" : 800,
+            "height" : 600,
+            "note" : "SVGA"
+        },
+        {
+            "width" : 854,
+            "height" : 480,
+            "note" : "16:9 for wechat videoCall"
+        },
+        {
+            "width" : 720,
+            "height" : 480,
+            "note" : "480p"
+        },
+        {
+            "width" : 640,
+            "height" : 480,
+            "note" : "VGA"
+        },
+        {
+            "width" : 640,
+            "height" : 360,
+            "note" : "16:9 for wechat videoCall"
+        },
+        {
+            "width" : 352,
+            "height" : 288,
+            "note" : "VGA"
+        },
+        {
+            "width" : 320,
+            "height" : 240,
+            "note" : "QVGA"
+        },
+        {
+            "width" : 176,
+            "height" : 144,
+            "note" : "QCIF"
+        }
+    ],
+    "CAMX__XIAOMI_CUSTOM_SUPPORTED_IMAGE_SIZES": [
+        {
+            "width" : 8160,
+            "height" : 6144,
+            "note" : "Tele SWRemosaic 4:3"
+        },
+        {
+            "width" : 8160,
+            "height" : 6120,
+            "note" : "SWRemosaic strict 4:3  Tele"
+        },
+        {
+            "width" : 4096,
+            "height" : 1728,
+            "note" : "Wide 12:5 (full screen) - Unfold"
+        },
+        {
+            "width" : 3536,
+            "height" : 3072,
+            "note" : "Wide & tele 23:20 (full screen) - Fold"
+        },
+        {
+            "width" : 3264,
+            "height" : 1368,
+            "note" : "Front 12:5 (full screen) - Unfold"
+        },
+        {
+            "width" : 2880,
+            "height" : 1620,
+            "note" : "Bokeh 2x T+W slave Wide 16:9 size"
+        },
+        {
+            "width" : 2880,
+            "height" : 1200,
+            "note" : "Bokeh 2x T+W slave Wide full frame size"
+        },
+        {
+            "width" : 2160,
+            "height" : 2160,
+            "note" : "Bokeh 2x T+W slave Wide 1:1 size"
+        },
+        {
+            "width" : 640,
+            "height" : 480,
+            "note" : "Bokeh 1X W+T slave 4:3 size"
+        },
+        {
+            "width" : 640,
+            "height" : 360,
+            "note" : "Bokeh 1X W+T slave 16:9 size"
+        },
+        {
+            "width" : 640,
+            "height" : 268,
+            "note" : "Bokeh 1X W+T slave full frame size"
+        },
+        {
+            "width" : 480,
+            "height" : 480,
+            "note" : "Bokeh 1X W+T slave 1:1 size"
+        },
+        {
+            "width" : 1716,
+            "height" : 720,
+            "note" : "Bokeh preview full frame size"
+        },
+        {
+            "width" : 720,
+            "height" : 720,
+            "note" : "Bokeh preview 1:1 size"
+        },
+        {
+            "width" : 4096,
+            "height" : 3072,
+            "note" : "Tele fakesat 4:3"
+        },
+        {
+            "width" : 3072,
+            "height" : 3072,
+            "note" : "Tele fakesat 1:1"
+        },
+        {
+            "width" : 4096,
+            "height" : 2304,
+            "note" : "Tele fakesat 16:9"
+        },
+        {
+            "width" : 4096,
+            "height" : 1728,
+            "note" : "Tele fakesat 12:5"
+        },
+        {
+            "width" : 1920,
+            "height" : 800,
+            "note" : "Film mode"
+        },
+        {
+            "width" : 1080,
+            "height" : 1080,
+            "note" : "1:1 preview"
+        },
+        {
+            "width" : 680,
+            "height" : 306,
+            "note" : "full screen map size"
+        },
+        {
+            "width" : 544,
+            "height" : 306,
+            "note" : "16:9 screen map size"
+        },
+        {
+            "width" : 408,
+            "height" : 306,
+            "note" : "4:3 screen map size"
+        },
+        {
+            "width" : 306,
+            "height" : 306,
+            "note" : "1:1 screen map size"
+        }
+    ],
+    "CAMX__XIAOMI_REAR_QCFA_IMAGE_SIZES": [
+        {
+            "width" : 8192,
+            "height" : 6144,
+            "note" : "Wide HWRemosaic 4:3"
+        },
+        {
+            "width" : 8160,
+            "height" : 6144,
+            "note" : "Ultra & Tele SWRemosaic 4:3"
+        },
+        {
+            "width" : 8160,
+            "height" : 6120,
+            "note" : "SWRemosaic strict 4:3  UW/Tele"
+        },
+        {
+            "width" : 8192,
+            "height" : 4608,
+            "note" : "Wide HWRemosaic 16:9"
+        },
+        {
+            "width" : 7680,
+            "height" : 4320,
+            "note" : "8k UHD"
+        },
+        {
+            "width" : 6144,
+            "height" : 8192,
+            "note" : "Wide HWRemosaic 4:3 heif"
+        },
+        {
+            "width" : 6144,
+            "height" : 8160,
+            "note" : "Ultra & Tele SWRemosaic 4:3 heif"
+        },
+        {
+            "width" : 3072,
+            "height" : 4096,
+            "note" : "Wide Binning 4:3 heif"
+        },
+        {
+            "width" : 3072,
+            "height" : 4080,
+            "note" : "Ultra & Tele active size for factory heif"
+        },
+        {
+            "width" : 3060,
+            "height" : 4080,
+            "note" : "Ultra & Tele Binning 4:3 heif"
+        },
+        {
+            "width" : 2304,
+            "height" : 4096,
+            "note" : "Wide Binning 16:9 heif"
+        },
+        {
+            "width" : 2296,
+            "height" : 4080,
+            "note" : "Ultra & Tele Binning 16:9 heif"
+        },
+        {
+            "width" : 1728,
+            "height" : 4096,
+            "note" : "Wide & Tele Binning 12:5 heif for full screen - Unfold"
+        },
+        {
+            "width" : 3072,
+            "height" : 3536,
+            "note" : "Wide & Tele Binning 23:20 heif for full screen - Fold"
+        },
+        {
+            "width" : 1836,
+            "height" : 4080,
+            "note" : "Ultra & Tele Binning 20:9 heif"
+        }
+    ],
+    "CAMX__XIAOMI_FRONT_QCFA_IMAGE_SIZES": [
+        {
+            "width" : 6528,
+            "height" : 4896,
+            "note" : "Front SWRemosaic 4:3"
+        },
+        {
+            "width" : 6528,
+            "height" : 3672,
+            "note" : "Front SWRemosaic 16:9"
+        },
+        {
+            "width" : 4896,
+            "height" : 4896,
+            "note" : "Front SWRemosaic 1:1"
+        },
+        {
+            "width" : 6528,
+            "height" : 2736,
+            "note" : "Front SWRemosaic 12:5 for full screen - unfold"
+        },
+        {
+            "width" : 4896,
+            "height" : 6528,
+            "note" : "Front SWRemosaic 4:3 heif"
+        },
+        {
+            "width" : 3672,
+            "height" : 6528,
+            "note" : "Front SWRemosaic 16:9 heif"
+        },
+        {
+            "width" : 2736,
+            "height" : 6528,
+            "note" : "Front SWRemosaic 12:5 heif for full screen - unfold"
+        },
+        {
+            "width" : 3840,
+            "height" : 2160,
+            "note" : "Front 4K video"
+        }
+    ],
+    "CAMX__XIAOMI_REAR_QCFA_LIMIT_IMAGE_SIZES": [
+        {
+            "width" : 7680,
+            "height" : 4320,
+            "note" : "8k UHD"
+        }
+    ],
+    "CAMX__XIAOMI_FRONT_QCFA_LIMIT_IMAGE_SIZES": [
+        {
+            "width" : 6528,
+            "height" : 4896,
+            "note" : "SWRemosaic 4:3 Front"
+        },
+        {
+            "width" : 6528,
+            "height" : 3672,
+            "note" : "SWRemosaic 16:9 Front"
+        },
+        {
+            "width" : 6528,
+            "height" : 2736,
+            "note" : "SWRemosaic 12:5 Front"
+        },
+        {
+            "width" : 3840,
+            "height" : 2160,
+            "note" : "4K 16:9 Front video"
+        }
+    ],
+    "CAMX__XIAOMI_SUPER_RESOLUTION_IMAGE_SIZES": [
+        {
+            "width" : 8192,
+            "height" : 6144,
+            "note" : "Wide HWRemosaic 4:3"
+        },
+        {
+            "width" : 8160,
+            "height" : 6144,
+            "note" : "Tele & Ultra SWRemosaic 4:3"
+        },
+        {
+            "width" : 8160,
+            "height" : 6120,
+            "note" : "SWRemosaic strict 4:3  UW/Tele"
+        },
+        {
+            "width" : 1440,
+            "height" : 1080,
+            "note" : "4:3 Preview"
+        }
+    ],
+    "CAMX__XIAOMI_RAW_IMAGE_SIZES": [
+        {
+            "width" : 4096,
+            "height" : 3072,
+            "note" : "wide"
+        },
+        {
+            "width" : 4080,
+            "height" : 3072,
+            "note" : "ultra & tele2x"
+        }
+    ],
+    "CAMX__XIAOMI_CUSTOM_SUPPORTED_THUMBNAIL_SIZES": [
+        {
+            "width" : 0,
+            "height" : 0,
+            "note" : ""
+        },
+        {
+            "width" : 200,
+            "height" : 90,
+            "note" : ""
+        },
+        {
+            "width" : 234,
+            "height" : 108,
+            "note" : ""
+        },
+        {
+            "width" : 240,
+            "height" : 240,
+            "note" : ""
+        },
+        {
+            "width" : 256,
+            "height" : 144,
+            "note" : ""
+        },
+        {
+            "width" : 320,
+            "height" : 240,
+            "note" : ""
+        }
+    ],
+    "CAMX__XIAOMI_REAR_HDR_BINNING_IMAGE_SIZES": [
+        {
+            "width" : 0,
+            "height" : 0,
+            "note" : "placeholder,invalid size"
+        }
+    ],
+    "CAMX__XIAOMI_VIDEO_SIZE_CUSTOM_SIZES": [
+        {
+            "width" : 7680,
+            "height" : 4320,
+            "maxFPS" : 24,
+            "isSensorOutput" : 1,
+            "note" : "8K, maxFps 24, not sensorOutput"
+        },
+        {
+            "width" : 3840,
+            "height" : 2160,
+            "maxFPS" : 24,
+            "isSensorOutput" : 0,
+            "note" : "4K, maxFps 24, not sensorOutput"
+        }
+    ],
+    "CHI__BOKEH_APERTURE_ABILITY": [
+        {
+            "mode" : 0,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 1.4,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Full Portrait bokeh aperture ability values"
+        },
+        {
+            "mode" : 1,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 2.8,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Bust Portrait bokeh aperture ability values"
+        },
+        {
+            "mode" : 2,
+            "numBokehAperture" : 17,
+            "defaultBokehAperture" : 0.95,
+            "availableBokehAperture" : [
+                0.95, 1.2, 1.4, 1.7, 2.0,
+                2.4, 2.8, 3.3, 4.0, 4.8,
+                5.6, 6.7, 8.0, 9.5, 11.0,
+                13.0, 16.0],
+            "note" : "MD Bokeh 50mm aperture ability values"
+        },
+        {
+            "mode" : 3,
+            "numBokehAperture" : 6,
+            "defaultBokehAperture" : 2.3,
+            "availableBokehAperture" : [
+                2.3, 2.5, 2.8, 3.2, 4.5,
+                6.3],
+            "note" : "MD Bokeh 90mm aperture ability values"
+        },
+        {
+            "mode" : 4,
+            "numBokehAperture" : 15,
+            "defaultBokehAperture" : 1.4,
+            "availableBokehAperture" : [
+                1.4, 1.7, 2.0, 2.4, 2.8,
+                3.3, 4.0, 4.8, 5.6, 6.7,
+                8.0, 9.5, 11.0, 13.0, 16.0],
+            "note" : "MD Bokeh 35mm aperture ability values"
+        },
+        {
+            "mode" : 5,
+            "numBokehAperture" : 16,
+            "defaultBokehAperture" : 1.25,
+            "availableBokehAperture" : [
+                1.25, 1.4, 1.7, 2.0, 2.4,
+                2.8, 3.3, 4.0, 4.8, 5.6,
+                6.7, 8.0, 9.5, 11.0, 13.0,
+                16.0],
+            "note" : "MD Bokeh 75mm aperture ability values"
+        },
+        {
+            "mode" : 6,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 2.8,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Portrait 1x bokeh aperture ability values"
+        },
+        {
+            "mode" : 7,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 2.8,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Portrait 1.5x bokeh aperture ability values"
+        },
+        {
+            "mode" : 8,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 4.5,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Portrait 2x bokeh aperture ability values"
+        },
+        {
+            "mode" : 9,
+            "numBokehAperture" : 25,
+            "defaultBokehAperture" : 4.5,
+            "availableBokehAperture" : [
+                1.0, 1.1, 1.2, 1.4, 1.6,
+                1.8, 2.0, 2.2, 2.5, 2.8,
+                3.2, 3.5, 4.0, 4.5, 5.0,
+                5.6, 6.3, 7.1, 8.0, 9.0,
+                10.0, 11.0, 13.0, 14.0, 16.0],
+            "note" : "Portrait 3x bokeh aperture ability values"
+        }
+    ],
+    "CHI__CUSTOMIZABLE_APK":[
+        {
+            "ApkFunctionType":"None",
+            "Mode": 0,
+            "ApkTable" : [""]
+        },
+        {
+            "ApkFunctionType":"ScanWhitelist",
+            "Mode": 1,
+            "ApkTable" : ["org.qiyi.pluginlibrary.component.InstrActivityProxy1",
+                                                "com.tencent.qqlive.qrcode.ui.ScanQRCustomActivity",
+                                                "com.meituan.android.scan.NewArActivity"]
+        },
+        {
+            "ApkFunctionType":"ScanBlacklist",
+            "Mode": 0,
+            "ApkTable" : [ "com.tencent.zebra",
+                                        "com.p1.mobile.putong",
+                                        "com.kwai.m2u",
+                                        "com.smile.gifmaker",
+                                        "com.achievo.vipshop",
+                                        "com.baidu.tieba"]
+        },
+        {
+            "ApkFunctionType":"MiuiCamera",
+            "Mode": 0,
+            "ApkTable" :["com.android.camera"]
+        },
+        {
+            "ApkFunctionType":"isVolteVideo",
+            "Mode": 0,
+            "ApkTable" :[ "org.codeaurora.ims"]
+        },
+        {
+            "ApkFunctionType":"forceFDEnabled",
+            "Mode": 0,
+            "ApkTable" :[ "com.tencent.mm",
+                                        "com.tencent.mobileqq"]
+        },
+        {
+            "ApkFunctionType":"VideoOptimization",
+            "Mode": 0,
+            "ApkTable" :[ "com.tencent.mm",
+                                        "com.tencent.mobileqq",
+                                        "org.codeaurora.ims"]
+        },
+        {
+            "ApkFunctionType":"AutoTrigger",
+            "Mode": 0,
+            "ApkTable" :["com.shizhuang.duapp",
+                                        "com.huodao.hdphone",
+                                        "com.jf.lkrj",
+                                        "com.baidu.haokan",
+                                        "com.ximalaya.ting.android",
+                                        "com.ss.android.lark",
+                                        "com.ss.android.lark.kami",
+                                        "com.baidu.tieba",
+                                        "com.mg.ec",
+                                        "jp.naver.line.android",
+                                        "com.tencent.wework",
+                                        "com.happyteam.dubbingshow",
+                                        "com.mi.health"]
+        },
+        {
+            "ApkFunctionType":"FixReconfigFlash",
+            "Mode": 0,
+            "ApkTable" :[ "com.qingqikeji.blackhorse.passenger"]
+        },
+        {
+            "ApkFunctionType":"ForVideoCallReduceFPS",
+            "Mode": 0,
+            "ApkTable" :["com.tencent.mm",
+                                       "com.tencent.mobileqq"]
+        },
+        {
+            "ApkFunctionType":"EnableVideoOut",
+            "Mode": 0,
+            "ApkTable" :["com.smile.gifmaker",
+                                          "com.kwai.m2u",
+                                          "jp.naver.line.android"]
+        },
+        {
+            "ApkFunctionType":"FactoryRunin",
+            "Mode": 0,
+            "ApkTable" :["com.xiaomi.runin"]
+        },
+        {
+            "ApkFunctionType":"ReconfigCaptureScene",
+            "Mode": 0,
+            "ApkTable" :["com.tencent.wework",
+                                        "com.youdao.translator"]
+        },
+        {
+            "ApkFunctionType":"SkipUselessFeature",
+            "Mode": 0,
+            "ApkTable" :[""]
+        },
+        {
+            "ApkFunctionType":"Whitelist",
+            "Mode": 0,
+            "ApkTable" :["com.zhihu.android",
+                         "air.tv.douyu.android",
+                         "com.duowan.kiwi",
+                         "com.lemon.faceu",
+                         "com.campmobile.snowcamera",
+                         "com.mt.mtxx.mtxx",
+                         "cn.soulapp.android"]
+        },
+        {
+            "ApkFunctionType":"DisableScanZoomControl",
+            "Mode": 0,
+            "ApkTable" :["com.xiaomi.scanner"]
+        },
+        {
+            "ApkFunctionType":"ForVideoLiveReduceFPS",
+            "Mode": 1,
+            "ApkTable" :["com.dy.liveV2.living.RecorderCameraActivityV2Portrait",
+                         "com.duowan.liveroom.LiveRoomActivity",
+                         "com.kuaishou.live.anchor.basic.activity.LivePushActivity"]
+        },
+        {
+            "ApkFunctionType":"ThirdBT709Enable",
+            "Mode": 1,
+            "ApkTable" :["com.tencent.mm.plugin.recordvideo.activity.MMRecordUI"]
+        },
+        {
+            "ApkFunctionType":"ThirdDXGEnable",
+            "Mode": 0,
+            "ApkTable" :[ "com.xingin.xhs",
+                                        "com.tencent.mm",
+                                        "com.ss.android.ugc.aweme"]
+        },
+        {
+            "ApkFunctionType":"MinishEV",
+            "Mode": 0,
+            "ApkTable" :[""]
+        },
+        {
+            "ApkFunctionType":"FactoryTest",
+            "Mode": 0,
+            "ApkTable" :["com.xiaomi.factory.mmi"]
+        },
+        {
+            "ApkFunctionType":"ThirdDXGDisable",
+            "Mode": 1,
+            "ApkTable" :["com.ss.android.ugc.aweme.live.LiveBroadcastActivity",
+                         "com.bytedance.android.xr.fusion.XrAvCallActivity",
+                         "com.xingin.alpha.emcee.AlphaEmceeActivity",
+                         "com.xingin.matrix.v2.redscanner.scanner.QrCodeScannerActivityV2",
+                         "com.tencent.mm.plugin.scanner.ui.BaseScanUI",
+                         "com.tencent.mm.plugin.voip.ui.VideoActivity",
+                         "com.tencent.mm.plugin.finder.feed.ui.FinderLiveAnchorAffinityUI",
+                         "com.tencent.mm.ui.LauncherUI",
+                         "com.tencent.mm.ui.chatting.ChattingUI"]
+        },
+        {
+            "ApkFunctionType":"GLVideoOptimization",
+            "Mode": 0,
+            "ApkTable" :["com.whatsapp"]
+        },
+        {
+            "ApkFunctionType":"FaceUnlock",
+            "Mode": 0,
+            "ApkTable" :["com.miui.face"]
+        },
+        {
+            "ApkFunctionType":"EnableVideocallBeauty",
+            "Mode": 0,
+            "ApkTable" :["com.tencent.mm"]
+        },
+        {
+            "ApkFunctionType":"Enable3PartEarlyPCR",
+            "Mode": 0,
+            "ApkTable" :["com.tencent.mm",
+                         "com.eg.android.AlipayGphone",
+                         "com.tencent.mobileqq",
+                         "com.sankuai.meituan",
+                         "com.gorgeous.lite"
+                        ]
+        },
+        {
+            "ApkFunctionType":"DisableGpuRotation",
+            "Mode": 0,
+            "ApkTable" :["com.cubic.autohome",
+                         "com.tencent.weread",
+                         "com.microsoft.emmx",
+                         "com.jiongji.andriod.card",
+                         "com.gkid.crazyrope"]
+        },
+        {
+            "ApkFunctionType":"IsWeChatPreview",
+            "Mode": 0,
+            "ApkTable" :["com.tencent.mm"]
+        },
+        {
+            "ApkFunctionType":"HighFpsForLowLight",
+            "Mode": 0,
+            "ApkTable" :["com.lemon.faceu",
+                         "com.xingin.xhs",
+                         "com.tencent.ttpic",
+                         "com.meiyan.meiyancamera",
+                         "com.campmobile.snowcamera",
+                         "com.meitu.meipaimv",
+                         "com.mt.mtxx.mtxx",
+                         "com.gorgeous.lite",
+                         "com.benqu.wuta",
+                         "com.sdu.didi.psnger",
+                         "com.jingyao.easybike",
+                         "com.qingqikeji.blackhorse.passenger",
+                         "com.ss.android.ugc.aweme",
+                         "com.smile.gifmaker",
+                         "com.tencent.weishi",
+                         "com.ss.android.article.video",
+                         "com.baidu.haokan",
+                         "tv.danmaku.bili",
+                         "com.ximalaya.ting.android",
+                         "com.tencent.mobileqq",
+                         "com.tencent.mm",
+                         "com.tencent.wework",
+                         "com.sina.weibo",
+                         "com.xingin.xhs",
+                         "com.alibaba.android.rimet",
+                         "com.eg.android.AlipayGphone",
+                         "com.dianping.v1",
+                         "com.sankuai.meituan",
+                         "com.taobao.idlefish",
+                         "ctrip.android.view",
+                         "com.Qunar",
+                         "com.taobao.trip",
+                         "com.ss.android.article.news",
+                         "com.taobao.taobao",
+                         "com.jingdong.app.mall",
+                         "com.xunmeng.pinduoduo",
+                         "com.achievo.vipshop",
+                         "com.suning.mobile.ebuy",
+                         "com.zhihu.android",
+                         "com.baidu.tieba",
+                         "com.youdao.dict",
+                         "com.baidu.homework",
+                         "com.facebook.katana",
+                         "com.instagram.android",
+                         "com.whatsapp",
+                         "com.snapchat.android",
+                         "com.twitter.android",
+                         "com.zing.zalo",
+                         "jp.naver.line.android",
+                         "com.facebook.orca",
+                         "com.zhiliaoapp.musically",
+                         "com.ss.android.ugc.trill"
+                        ]
+        },
+        {
+            "ApkFunctionType":"DisableEISGpuRotation",
+            "Mode": 1,
+            "ApkTable" :["com.alipay.mobile.beehive.capture.activity.CaptureActivity",
+                         "com.sina.weibo.mediaproducer.activity.StoryCameraIndependentActivity"]
+        },
+        {
+            "ApkFunctionType":"EnableGpuFlip",
+            "Mode": 1,
+            "ApkTable" :["com.tencent.wework.msg.controller.CustomCameraActivity"]
+        }
+    ],
+    "CAMX__TELE_MAX_SR_SCALING": 1.0,
+    "CHI__BOKEH_DESIRED_CROP_SETTING": [
+        {
+            "modeInBokehTab" : "Full",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [4096, 3072],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "Full Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "Bust",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [4096, 3072],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [2880, 2160],
+            "note" : "Bust Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "Bust",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2004, 1504],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "Bust Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "35mm",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2692, 2020],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "35mm Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "50mm",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [3852, 2888],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [2880, 2160],
+            "note" : "50mm Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "50mm",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [1884, 1412],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "50mm Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "75mm",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2568, 1926],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [1920, 1440],
+            "note" : "75mm Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "75mm",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [1256, 942],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "75mm Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "90mm",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2140, 1604],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [1440, 1080],
+            "note" : "90mm Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "90mm",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [1048, 784],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "90mm Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "1XBokeh",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [4096, 3072],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "1XBokeh Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "1_5XBokeh",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2692, 2020],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "1_5XBokeh Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "2XBokeh",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [4096, 3072],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [2880, 2160],
+            "note" : "2XBokeh Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "2XBokeh",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2004, 1504],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "2XBokeh Wide(Binning) + UltraWide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "3XBokeh",
+            "sensorCombination" : "T-W",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [2568, 1926],
+            "slaveSensorOut": [2880, 2160],
+            "slaveDesiredCrop": [1920, 1440],
+            "note" : "3XBokeh Tele(Binning) + Wide(Binning)"
+        },
+        {
+            "modeInBokehTab" : "3XBokeh",
+            "sensorCombination" : "W-UW",
+            "masterSensorCapHint" : "BIN",
+            "slaveSensorCapHint" : "BIN",
+            "masterSensorOut": [4096, 3072],
+            "masterDesiredCrop": [1256, 942],
+            "slaveSensorOut": [640, 480],
+            "slaveDesiredCrop": [640, 480],
+            "note" : "3XBokeh Wide(Binning) + UltraWide(Binning)"
+        }
+    ],
+    "CHI__BOKEH_ZOOM_ROLE_MAP": [
+        {
+            "modeInBokeh": 0,
+            "bokehZoomRatioVaule": 1.0,
+            "bokehRole": 63,
+            "note" : "Full Portrait bokeh"
+        },
+        {
+            "modeInBokeh": 1,
+            "bokehZoomRatioVaule": 2,
+            "bokehRole": 61,
+            "note" : "Bust Portrait bokeh"
+        },
+        {
+            "modeInBokeh": 2,
+            "bokehZoomRatioVaule":2.173913,
+            "bokehRole": 61,
+            "note" : "MD Bokeh 50mm"
+        },
+        {
+            "modeInBokeh": 3,
+            "bokehZoomRatioVaule": 3.913043,
+            "bokehRole": 61,
+            "note" : "MD Bokeh 90mm"
+        },
+        {
+            "modeInBokeh": 4,
+            "bokehZoomRatioVaule": 1.521739,
+            "bokehRole": 63,
+            "note" : "MD Bokeh 35mm"
+        },
+        {
+            "modeInBokeh": 5,
+            "bokehZoomRatioVaule": 3.260869,
+            "bokehRole": 61,
+            "note" : "MD Bokeh 75mm"
+        },
+        {
+            "modeInBokeh": 6,
+            "bokehZoomRatioVaule": 1.0,
+            "bokehRole": 63,
+            "note" : "Portrait 1x"
+        },
+        {
+            "modeInBokeh": 7,
+            "bokehZoomRatioVaule": 1.51,
+            "bokehRole": 63,
+            "note" : "Portrait 1.5x"
+        },
+        {
+            "modeInBokeh": 8,
+            "bokehZoomRatioVaule": 2.0,
+            "bokehRole": 61,
+            "note" : "Portrait 2x"
+        },
+        {
+            "modeInBokeh": 9,
+            "bokehZoomRatioVaule": 3.26,
+            "bokehRole": 61,
+            "note" : "Portrait 3x"
+        }
+    ],
+    "CHI__BOKEH_SQUARE_SIZE_SUPPORT": [
+        {
+            "bokehRole" : 1,
+            "supportSquareSize" : 1
+        },
+        {
+            "bokehRole" : 61,
+            "supportSquareSize" : 1
+        },
+        {
+            "bokehRole" : 63,
+            "supportSquareSize" : 1
+        }
+    ],
+    "CHI__BOKEH_LEGACY_SNAPSHOT_STREAMS_SETTING": [
+        {
+            "bokehRole": 61,
+            "masterCamIndex" : 1,
+            "slaveCamIndex" : 0,
+            "masterYuvSize": [4096, 3072, 4096, 2304, 4096, 1728, 3072, 3072],
+            "slaveYuvSize": [2880, 2160, 2880, 1620, 2880, 1200, 2160, 2160],
+            "masterRawSize": [4096, 3072, 4096, 3072, 4096, 3072, 4096, 3072],
+            "slaveRawSize": [2880, 2160, 2880, 2160, 2880, 2160, 2880, 2160],
+            "masterRemosaicYuvSize": [],
+            "slaveRemosaicYuvSize": [],
+            "masterRemosaicRawSize": [],
+            "slaveRemosaicRawSize": [],
+            "pictureSize": [4096, 3072, 4096, 2304, 4096, 1728, 3072, 3072]
+        },
+        {
+            "bokehRole": 63,
+            "masterCamIndex" : 0,
+            "slaveCamIndex" : 1,
+            "masterYuvSize": [4096, 3072, 4096, 2304, 4096, 1728, 3072, 3072],
+            "slaveYuvSize": [640, 480, 640, 360, 640, 268, 480, 480],
+            "masterRawSize": [4096, 3072, 4096, 3072, 4096, 3072, 4096, 3072],
+            "slaveRawSize": [640, 480, 640, 480, 640, 480, 640, 480],
+            "masterRemosaicYuvSize": [],
+            "slaveRemosaicYuvSize": [],
+            "masterRemosaicRawSize": [],
+            "slaveRemosaicRawSize": [],
+            "pictureSize": [4096, 3072, 4096, 2304, 4096, 1728, 3072, 3072]
+        }
+    ],
+    "CHI__FEATURES_SYNC_CREATE_LIST": [
+        "RealTimeMCX",
+        "MultiCameraReprocessRealtime",
+        "FeatureMux"
+    ],
+    "CHI__FEATURE_IN_OPMODE": [
+        {
+            "Op_mode": 36866,
+            "Feature_List": ["AnchorSync",
+            "Bayer2Yuv",
+            "TintlessBGRegenerationForHDR",
+            "FeatureMux",
+            "FormatConvertor",
+            "SWRemosaic",
+            "MMF",
+            "MultiCameraReprocessRealtime",
+            "Memcpy",
+            "RealTimeMCX",
+            "RealTimeSerializer"]
+        },
+        {
+            "Op_mode": 36864,
+            "Feature_List":["FeatureMux",
+            "Bayer2Yuv",
+            "MultiCameraReprocessRealtime",
+            "RealTimeMCX",
+            "MMF",
+            "AnchorSync",
+            "FormatConvertor"]
+        },
+        {
+            "Op_mode": 32772,
+            "Feature_List":["AnchorSync",
+            "Bayer2Yuv",
+            "FeatureMux",
+            "JPEG",
+            "MultiCameraReprocessRealtime",
+            "RealTimeMCX",
+            "OfflineReprocess",
+            "RealTime",
+            "Demux",
+            "MFHDRFusion",
+            "HDR",
+            "Serializer",
+            "RealTimeSerializer"]
+        },
+        {
+            "Op_mode": 36865,
+            "Feature_List":["AnchorSync",
+            "Bayer2Yuv",
+            "MMF",
+            "FormatConvertor",
+            "RealTime"]
+        },
+        {
+            "Op_mode": 36867,
+            "Feature_List":["RealTime",
+            "Bayer2Yuv",
+            "AnchorSync",
+            "FormatConvertor",
+            "MMF"]
+        },
+        {
+            "Op_mode": 36868,
+            "Feature_List":["AnchorSync",
+            "MMF",
+            "RealTime",
+            "Bayer2Yuv",
+            "RealTimeWithSWRemosaic"]
+        },
+        {
+            "Op_mode": 32778,
+            "Feature_List":["AnchorSync",
+            "Bayer2Yuv",
+            "RealTime",
+            "FormatConvertor",
+            "MMF",
+            "RealTimeMCX",
+            "MultiCameraReprocessRealtime",
+            "FeatureMux",
+            "RealTimeSerializer"]
+        },
+        {
+            "Op_mode": 0,
+            "Feature_List":["MultiCameraReprocessRealtime",
+            "AnchorSync",
+            "FeatureMux",
+            "Bayer2Yuv",
+            "Y2YMultiPreview",
+            "RealTime",
+            "RealTimeMCX",
+            "JPEG",
+            "OfflineReprocess",
+            "MMF",
+            "RealtimePostProcessor",
+            "YUVReprocess"]
+        }
+    ],
+    "CAMX__SENSOR_SECONDARY_SUPPLIER": {
+        "roleId": 0,
+        "vendorId": 3,
+        "reserved": "",
+        "note": "vendorId is writed into OTP, and obtains it by vendorIdOffset"
+    },
+    "CAMX__ENABLE_HW_LDC": 1,
+    "CHI__NEED_SKIP_USELESS_FEATURE": 1,
+    "CHI__THIRDPARTY_FEATURE_BY_ACTIVITY": [],
+    "CHI_SMARTFOV_ZOOM_RATIO_MAP" : [
+        {
+            "roleId" : 1,
+            "version" : 1.0,
+            "maxZoomRatio" : 1.0,
+            "zoomRatioMap" : [
+                0.8, 1.0,
+                1.0, 1.25
+            ]
+        }
+    ],
+    "CHI__ELL_FULL_FOCUS_SECTION_ENABLE": 1,
+    "__OVERLAP_NEW_CONFIG_INSERT_POINT__":0
+}
